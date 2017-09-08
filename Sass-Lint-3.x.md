@@ -18,3 +18,5 @@ Rough thoughts for Sass Lint 3.x
 - STDIN for CLI
 - Only support [LTS](https://github.com/nodejs/LTS) Node versions (active only? maintenance+active?)
 - Refactor all tests to test output rather than count errors/warnings
+- Validate config
+- Errors/Fatals as reported error messages rather than full on exceptions where possible
