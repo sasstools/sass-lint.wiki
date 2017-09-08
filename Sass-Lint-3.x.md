@@ -16,3 +16,4 @@ Rough thoughts for Sass Lint 3.x
 - [Browserslist](https://www.npmjs.com/package/browserslist) support
 - Single AST traversal
 - STDIN for CLI
+- Only support [LTS](https://github.com/nodejs/LTS) Node versions (active only? maintenance+active?)
